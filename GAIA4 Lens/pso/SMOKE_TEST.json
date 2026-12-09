@@ -1,0 +1,24 @@
+{
+  "mode": "three tiny smoke runs (not research fits)",
+  "gaia_used": false,
+  "verified_paired_archive": true,
+  "distinct_seeds": true,
+  "local_reference_chi2": 19703.357818750905,
+  "runs": [
+    {
+      "seed": 1307,
+      "objective_calls": 32,
+      "test_status": "passed"
+    },
+    {
+      "seed": 2203,
+      "objective_calls": 32,
+      "test_status": "passed"
+    },
+    {
+      "seed": 9109,
+      "objective_calls": 32,
+      "test_status": "passed"
+    }
+  ]
+}
