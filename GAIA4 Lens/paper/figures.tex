@@ -1,0 +1,53 @@
+% Include from an A&A manuscript with \input{figures.tex}.
+% The standalone aa preview uses the same figure blocks and captions.
+\begin{figure*}
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig01_hst_model.pdf}
+  \caption{HST image and \textsc{lenstronomy} model of HE\,0435$-$1223.
+    (a) WFC3/IR F160W imaging, with the four quasar images (A--D), sky
+    orientation, and angular scale marked. (b) Image-plane reconstruction
+    for the frozen HST-only fit with the mass of the known galaxy G1 free.
+    Panels (a) and (b) use the same asinh stretch in electrons per second.
+    (c) Data minus model divided by the per-pixel uncertainty, displayed
+    only where the pixel diagnostic is valid. The dashed contour indicates
+    the reserved region around C. Values beyond $\pm10$ are clipped.
+    This residual map is not covariance-whitened.}
+  \label{fig:hst-model}
+\end{figure*}
+
+\begin{figure*}
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig02_static_astrometry.pdf}
+  \caption{Static relative astrometry compared with Gaia DR4.
+    (a) Separation differences for all six image pairs, using direct HST
+    core centroids or the HST-only lens models with G1 mass fixed to zero
+    or free (its light is present in both). (b) RMS of the four
+    two-dimensional position residuals after removing a common translation,
+    with no rotation or scale fit. The HST-only models have frozen lens mass
+    parameters and fit the point-source position from the HST centroids
+    of A, B and D; no Gaia positions were used in the fits. Pair separations
+    sharing an image are not independent.}
+  \label{fig:static-astrometry}
+\end{figure*}
+
+\begin{figure*}
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig03_gaia_scan_angle.pdf}
+  \caption{Gaia DR4 scan-angle tests and sensitivity for HE\,0435$-$1223.
+    $K_3$ and $K_5$ denote the third and fifth scan-angle harmonics.
+    PM and $\varpi$ are relative proper motion and differential parallax.
+    (a) Adjusted $p$ values from the maximum across six pairs, calibrated
+    by synchronized observing-period sign flips within each model.
+    The tests are not adjusted across the four model choices.
+    (b) For B--C, large symbols show the full data and small dots show the
+    39 single-period omissions, with horizontal jitter for visibility;
+    vertical segments show the full range, not a confidence interval.
+    The dashed line in (a) and (b) marks $p=0.05$.
+    (c) B--C recovery at a nominal 5\% six-pair false-alarm rate
+    for an injected differential $K_3$ signal. The blue line and shading
+    show the original test averaged over injected phase and the envelope
+    across twelve phase bins, respectively. Symbols give the interpolated
+    50\% and 90\% recovery amplitudes for each test. This is sensitivity
+    to a scan-angle signal, not to an astrophysical deflection.}
+  \label{fig:gaia-scan}
+\end{figure*}
