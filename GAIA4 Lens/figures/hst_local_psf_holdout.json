@@ -1,0 +1,264 @@
+{
+  "gaia_used": false,
+  "training_image_labels": [
+    "A",
+    "B",
+    "D"
+  ],
+  "c_flux_aperture_only": true,
+  "calibration": {
+    "calibrators": "ABD",
+    "nfev": 10,
+    "status": 2,
+    "kernel_half_L1": 0.009852235923936204,
+    "correction_modes": [
+      -0.002926800088747342,
+      0.04241777032139452,
+      0.041069918690545416,
+      0.034643621223906094,
+      -0.011411953927582034,
+      0.03382393322836301
+    ],
+    "bound_count": 0,
+    "calibrator_offsets": {
+      "A": [
+        -0.06429320984355426,
+        -0.09939783071621186
+      ],
+      "B": [
+        0.08916706269748853,
+        0.029781805503195723
+      ],
+      "D": [
+        -0.0011036130427845012,
+        -0.011110397417387067
+      ]
+    }
+  },
+  "outer_g1_pilot": {
+    "training_pixels": 1275,
+    "status": 2
+  },
+  "calibrator_holdouts": [
+    {
+      "test_image": "A",
+      "fit": {
+        "calibrators": "BD",
+        "nfev": 8,
+        "status": 2,
+        "kernel_half_L1": 0.013656016013457301,
+        "correction_modes": [
+          0.015495454717220105,
+          0.08033883938267793,
+          0.08058206751927738,
+          -0.008422814481899852,
+          -0.022644286554577307,
+          0.02513520446697805
+        ],
+        "bound_count": 0,
+        "calibrator_offsets": {
+          "B": [
+            0.08888011189222945,
+            0.028967298596550704
+          ],
+          "D": [
+            -0.005602626310803534,
+            -0.010550909352545235
+          ]
+        }
+      },
+      "reference": {
+        "test_n": 48,
+        "normalizer_n": 10,
+        "rms": 12.292118405541606,
+        "raw_rms": 0.3175601247984881,
+        "normalizer_flux": 360.2614122577185,
+        "worst_xy": [
+          23,
+          29
+        ],
+        "worst_signed_e_per_s": 1.1144575219304693,
+        "previous_peak_e_per_s": 1.2354467282551633
+      },
+      "corrected": {
+        "test_n": 48,
+        "normalizer_n": 10,
+        "rms": 12.669962633320027,
+        "raw_rms": 0.3161155938139949,
+        "normalizer_flux": 363.78659863298014,
+        "worst_xy": [
+          23,
+          29
+        ],
+        "worst_signed_e_per_s": 1.068004812068752,
+        "previous_peak_e_per_s": 1.2354467282551633
+      }
+    },
+    {
+      "test_image": "B",
+      "fit": {
+        "calibrators": "AD",
+        "nfev": 9,
+        "status": 2,
+        "kernel_half_L1": 0.008641386205422564,
+        "correction_modes": [
+          0.026145467586960916,
+          0.03924467278605667,
+          0.023126374249610292,
+          0.06038766461293584,
+          -0.01160583835076643,
+          0.03403822905896368
+        ],
+        "bound_count": 0,
+        "calibrator_offsets": {
+          "A": [
+            -0.06335295205065468,
+            -0.09705072517945096
+          ],
+          "D": [
+            0.0012639859765077336,
+            -0.011321992402285404
+          ]
+        }
+      },
+      "reference": {
+        "test_n": 50,
+        "normalizer_n": 9,
+        "rms": 8.947205506877292,
+        "raw_rms": 0.2017611654034626,
+        "normalizer_flux": 260.1386192938642,
+        "worst_xy": [
+          39,
+          35
+        ],
+        "worst_signed_e_per_s": 0.8036085819625534,
+        "previous_peak_e_per_s": 1.235446920817203
+      },
+      "corrected": {
+        "test_n": 50,
+        "normalizer_n": 9,
+        "rms": 8.963727421437097,
+        "raw_rms": 0.20266268084001338,
+        "normalizer_flux": 260.47279371094317,
+        "worst_xy": [
+          39,
+          35
+        ],
+        "worst_signed_e_per_s": 0.7789653721026681,
+        "previous_peak_e_per_s": 1.2354469452290977
+      }
+    },
+    {
+      "test_image": "D",
+      "fit": {
+        "calibrators": "AB",
+        "nfev": 9,
+        "status": 2,
+        "kernel_half_L1": 0.011567105114681748,
+        "correction_modes": [
+          -0.02538368648029356,
+          0.03425583435798703,
+          0.02348821450877352,
+          0.05831358228920847,
+          0.0016309189301470597,
+          0.03936332284481106
+        ],
+        "bound_count": 0,
+        "calibrator_offsets": {
+          "A": [
+            -0.06339775308711099,
+            -0.09915164467865793
+          ],
+          "B": [
+            0.09079459297392771,
+            0.03015721662467686
+          ]
+        }
+      },
+      "reference": {
+        "test_n": 48,
+        "normalizer_n": 9,
+        "rms": 6.974762092423088,
+        "raw_rms": 0.16697807340380372,
+        "normalizer_flux": 193.15950195394217,
+        "worst_xy": [
+          29,
+          19
+        ],
+        "worst_signed_e_per_s": 0.5248090623195729,
+        "previous_peak_e_per_s": 1.2354467282551633
+      },
+      "corrected": {
+        "test_n": 48,
+        "normalizer_n": 9,
+        "rms": 6.945698190003233,
+        "raw_rms": 0.1677562697243025,
+        "normalizer_flux": 194.93687367079866,
+        "worst_xy": [
+          29,
+          19
+        ],
+        "worst_signed_e_per_s": 0.503788036158539,
+        "previous_peak_e_per_s": 1.2354467282551633
+      }
+    }
+  ],
+  "reference_C": {
+    "test_n": 25,
+    "normalizer_n": 9,
+    "rms": 13.26707284505437,
+    "raw_rms": 0.2814269608024086,
+    "normalizer_flux": 290.6300269760559,
+    "worst_xy": [
+      44,
+      29
+    ],
+    "worst_signed_e_per_s": -0.8581365127181599,
+    "previous_peak_e_per_s": 0.08672563815374845
+  },
+  "corrected_C": {
+    "test_n": 25,
+    "normalizer_n": 9,
+    "rms": 13.313800352250974,
+    "raw_rms": 0.2853186001641317,
+    "normalizer_flux": 292.62649033044914,
+    "worst_xy": [
+      44,
+      29
+    ],
+    "worst_signed_e_per_s": -0.8321071515671342,
+    "previous_peak_e_per_s": 0.11077065954982945
+  },
+  "centroid_sensitivity": [
+    {
+      "dx": 0.0,
+      "dy": 0.0,
+      "reference_rms": 13.26707284505437,
+      "corrected_rms": 13.313800352250974
+    },
+    {
+      "dx": -0.1,
+      "dy": 0.0,
+      "reference_rms": 15.40054068461457,
+      "corrected_rms": 15.545979893974044
+    },
+    {
+      "dx": 0.1,
+      "dy": 0.0,
+      "reference_rms": 13.818776133912035,
+      "corrected_rms": 14.12317902086419
+    },
+    {
+      "dx": 0.0,
+      "dy": -0.1,
+      "reference_rms": 11.252785302826833,
+      "corrected_rms": 11.154892861236316
+    },
+    {
+      "dx": 0.0,
+      "dy": 0.1,
+      "reference_rms": 17.024686221819614,
+      "corrected_rms": 17.366991514777055
+    }
+  ]
+}
