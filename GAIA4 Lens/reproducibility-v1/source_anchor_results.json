@@ -1,0 +1,1166 @@
+{
+  "scope": "Post hoc source-anchor sensitivity, not a new mass fit, a blind test, or an independent published model. For a held image only the source-coordinate fit omits its HST centroid; the centroid supplies the branch seed. The four-image registration uses all four; the separate omitted-image metric uses a translation from the other three.",
+  "inputs_sha256": {
+    "figures/hst_static_predictions.json": "126e49439f213e52dc31d7c2daf29d77277d93907ce26cd98ce500d383b1ce4f",
+    "figures/hst_g1_paired.json": "9798f7c5e34085131e5449313dbe5e0141583f3f1e025c908182e67f6b26cf34",
+    "data/gaia_static_centroids.json": "592acd7b2bb32230975d1f72ab91903e36d48f3a0d4e10b680718a0010e01b90",
+    "figures/gaia_static_vs_hst.json": "61c2dd0500796abe06d8830592323c78d172550a9d6bd9b36c92f9c2a8c1598e",
+    "data/hst_pso_inputs_v1.npz": "fdc3835a795e7155259a6a0c917ffc57d627698ee0a3a5db9f74d9348d1eb4c2",
+    "GAIA4_Lens_PSO.ipynb": "e14181369d1631cee4171a46b719481f01c73bf08eaa6b5f9aa73d57daf97247",
+    "figures/hst_c_flux_anchor.json": "1dd2f67f23c100182cb7701dcdbda28694b501bd26cf8f6281d2cd33b6a61988"
+  },
+  "rows": [
+    {
+      "mass": "mass_off",
+      "centroids": "guarded_A",
+      "omitted": "A",
+      "source_anchors": "BCD",
+      "source_EN_arcsec": [
+        -0.0025433111719527254,
+        0.060068994724410726
+      ],
+      "training_HST_fit_rms_mas": 13.98729098947729,
+      "omitted_predicted_minus_HST_mas": 77.45581435937792,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 80.04774799864815,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 2.088361577181564,
+      "four_image_prediction_Gaia_rms_mas": 36.45692782476793,
+      "four_image_direct_HST_Gaia_rms_mas": 1.0461212833128906,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 86.19492109630642,
+        "AC": 45.12688860586195,
+        "AD": -32.52422272363742,
+        "BC": -2.044041860658581,
+        "BD": 1.3735015112183646,
+        "CD": 5.9437476508999225
+      }
+    },
+    {
+      "mass": "mass_off",
+      "centroids": "guarded_A",
+      "omitted": "B",
+      "source_anchors": "ACD",
+      "source_EN_arcsec": [
+        -0.009438772546549635,
+        0.06702439461615896
+      ],
+      "training_HST_fit_rms_mas": 34.917844417466284,
+      "omitted_predicted_minus_HST_mas": 16.644930641699858,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 17.191013247850314,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 1.4922596071031222,
+      "four_image_prediction_Gaia_rms_mas": 25.468517438171165,
+      "four_image_direct_HST_Gaia_rms_mas": 1.0461212833128906,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 44.687480652570684,
+        "AC": 33.71838394598626,
+        "AD": -28.923747716496564,
+        "BC": -0.16898827639511182,
+        "BD": 2.217239355901711,
+        "CD": 32.64545490240016
+      }
+    },
+    {
+      "mass": "mass_off",
+      "centroids": "guarded_A",
+      "omitted": "C",
+      "source_anchors": "ABD",
+      "source_EN_arcsec": [
+        -0.008319303065192485,
+        0.07310126312584153
+      ],
+      "training_HST_fit_rms_mas": 28.737855538970145,
+      "omitted_predicted_minus_HST_mas": 53.62192626358748,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 43.509114981010846,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 1.0133257985492314,
+      "four_image_prediction_Gaia_rms_mas": 25.200139772479083,
+      "four_image_direct_HST_Gaia_rms_mas": 1.0461212833128906,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 43.088465975950385,
+        "AC": 25.322741531119846,
+        "AD": -14.661436435650785,
+        "BC": -26.09422026410175,
+        "BD": 1.920312783990994,
+        "CD": 38.234139034186
+      }
+    },
+    {
+      "mass": "mass_off",
+      "centroids": "guarded_A",
+      "omitted": "D",
+      "source_anchors": "ABC",
+      "source_EN_arcsec": [
+        -0.012096077183675093,
+        0.06643171230556313
+      ],
+      "training_HST_fit_rms_mas": 29.693910893970394,
+      "omitted_predicted_minus_HST_mas": 39.98494795050722,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 25.090980586729508,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 0.4089777835855674,
+      "four_image_prediction_Gaia_rms_mas": 25.111587023695265,
+      "four_image_direct_HST_Gaia_rms_mas": 1.0461212833128906,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 32.114192305531105,
+        "AC": 33.557518725688624,
+        "AD": -34.2134285397517,
+        "BC": 12.192874658043138,
+        "BD": 2.4070622973822537,
+        "CD": 38.2415528737497
+      }
+    },
+    {
+      "mass": "mass_off",
+      "centroids": "guarded_B",
+      "omitted": "A",
+      "source_anchors": "BCD",
+      "source_EN_arcsec": [
+        -0.0019040736329437832,
+        0.0583352623373969
+      ],
+      "training_HST_fit_rms_mas": 15.613666188120508,
+      "omitted_predicted_minus_HST_mas": 82.95911043287857,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 84.46696483190422,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 2.1841209387296354,
+      "four_image_prediction_Gaia_rms_mas": 38.5992670106128,
+      "four_image_direct_HST_Gaia_rms_mas": 1.9165420692327797,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 91.11706122492569,
+        "AC": 47.39987797283493,
+        "AD": -35.08523346421771,
+        "BC": 1.6825503347697577,
+        "BD": 1.3156039123000483,
+        "CD": 1.8190571885538702
+      }
+    },
+    {
+      "mass": "mass_off",
+      "centroids": "guarded_B",
+      "omitted": "B",
+      "source_anchors": "ACD",
+      "source_EN_arcsec": [
+        -0.009938735109347289,
+        0.06564402253420895
+      ],
+      "training_HST_fit_rms_mas": 37.24091453311467,
+      "omitted_predicted_minus_HST_mas": 22.744460861123542,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 16.86873356205299,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 2.7744833036043786,
+      "four_image_prediction_Gaia_rms_mas": 26.10361862371168,
+      "four_image_direct_HST_Gaia_rms_mas": 1.9165420692327797,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 43.90052595586576,
+        "AC": 35.4388928427411,
+        "AD": -32.60836745376787,
+        "BC": 6.530063707764157,
+        "BD": 2.287387821881566,
+        "CD": 32.00584530237552
+      }
+    },
+    {
+      "mass": "mass_off",
+      "centroids": "guarded_B",
+      "omitted": "C",
+      "source_anchors": "ABD",
+      "source_EN_arcsec": [
+        -0.007932630544755447,
+        0.07186179036914475
+      ],
+      "training_HST_fit_rms_mas": 32.56354707982998,
+      "omitted_predicted_minus_HST_mas": 53.931613513612376,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 41.24917958801607,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 2.821996323865317,
+      "four_image_prediction_Gaia_rms_mas": 25.42364054752781,
+      "four_image_direct_HST_Gaia_rms_mas": 1.9165420692327797,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 46.49046683846814,
+        "AC": 27.32893536156962,
+        "AD": -16.620314769822926,
+        "BC": -23.18865223668604,
+        "BD": 1.9012207392092932,
+        "CD": 35.634362452166215
+      }
+    },
+    {
+      "mass": "mass_off",
+      "centroids": "guarded_B",
+      "omitted": "D",
+      "source_anchors": "ABC",
+      "source_EN_arcsec": [
+        -0.012043306468277608,
+        0.06517910881134445
+      ],
+      "training_HST_fit_rms_mas": 32.26219100772664,
+      "omitted_predicted_minus_HST_mas": 42.95461846495066,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 26.378789348489793,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 2.3850063601342817,
+      "four_image_prediction_Gaia_rms_mas": 26.06067861554165,
+      "four_image_direct_HST_Gaia_rms_mas": 1.9165420692327797,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 33.993786690356046,
+        "AC": 35.30483524150577,
+        "AD": -36.82257513914374,
+        "BC": 16.226845309753344,
+        "BD": 2.413799351641046,
+        "CD": 36.48318580044361
+      }
+    },
+    {
+      "mass": "mass_off",
+      "centroids": "fixed_A",
+      "omitted": "A",
+      "source_anchors": "BCD",
+      "source_EN_arcsec": [
+        -0.0024789576295885687,
+        0.06013606500300006
+      ],
+      "training_HST_fit_rms_mas": 14.035239080557384,
+      "omitted_predicted_minus_HST_mas": 78.1624700368787,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 80.11120901714106,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 2.359815888399271,
+      "four_image_prediction_Gaia_rms_mas": 36.477387041347725,
+      "four_image_direct_HST_Gaia_rms_mas": 1.148326458507072,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 86.42213475583526,
+        "AC": 45.06527480905788,
+        "AD": -32.27700291709698,
+        "BC": -2.517732137233452,
+        "BD": 1.356748294170302,
+        "CD": 5.875933146374791
+      }
+    },
+    {
+      "mass": "mass_off",
+      "centroids": "fixed_A",
+      "omitted": "B",
+      "source_anchors": "ACD",
+      "source_EN_arcsec": [
+        -0.009530530622041067,
+        0.06710548128508428
+      ],
+      "training_HST_fit_rms_mas": 35.245258225366754,
+      "omitted_predicted_minus_HST_mas": 17.11823174543643,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 16.85476279853038,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 1.6380906450520487,
+      "four_image_prediction_Gaia_rms_mas": 25.37491874713012,
+      "four_image_direct_HST_Gaia_rms_mas": 1.148326458507072,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 44.13033376556814,
+        "AC": 33.57173280501365,
+        "AD": -28.892898685625596,
+        "BC": -0.09319093263206923,
+        "BD": 2.22455128815227,
+        "CD": 32.974714144774
+      }
+    },
+    {
+      "mass": "mass_off",
+      "centroids": "fixed_A",
+      "omitted": "C",
+      "source_anchors": "ABD",
+      "source_EN_arcsec": [
+        -0.00828702685543315,
+        0.07326111820075569
+      ],
+      "training_HST_fit_rms_mas": 29.107464652318786,
+      "omitted_predicted_minus_HST_mas": 54.055049485314655,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 43.789464636306434,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 1.00227406076931,
+      "four_image_prediction_Gaia_rms_mas": 25.264664164246334,
+      "four_image_direct_HST_Gaia_rms_mas": 1.148326458507072,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 43.067732218951505,
+        "AC": 25.093471510605013,
+        "AD": -14.288517878354696,
+        "BC": -26.80126866546925,
+        "BD": 1.9103162124702067,
+        "CD": 38.37796134844575
+      }
+    },
+    {
+      "mass": "mass_off",
+      "centroids": "fixed_A",
+      "omitted": "D",
+      "source_anchors": "ABC",
+      "source_EN_arcsec": [
+        -0.012148635179758734,
+        0.06650042796994375
+      ],
+      "training_HST_fit_rms_mas": 30.038741832810828,
+      "omitted_predicted_minus_HST_mas": 40.33716621764022,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 25.106679671963185,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 0.347084108717182,
+      "four_image_prediction_Gaia_rms_mas": 25.06362367691315,
+      "four_image_direct_HST_Gaia_rms_mas": 1.148326458507072,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 31.76109566032528,
+        "AC": 33.4420882555778,
+        "AD": -34.14555280029913,
+        "BC": 12.163909326570774,
+        "BD": 2.4085645443979047,
+        "CD": 38.457071259022314
+      }
+    },
+    {
+      "mass": "mass_off",
+      "centroids": "fixed_B",
+      "omitted": "A",
+      "source_anchors": "BCD",
+      "source_EN_arcsec": [
+        -0.0015302020998138352,
+        0.058522431099437985
+      ],
+      "training_HST_fit_rms_mas": 15.765059960122006,
+      "omitted_predicted_minus_HST_mas": 83.13713886890093,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 85.14845667040808,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 1.4268927084211118,
+      "four_image_prediction_Gaia_rms_mas": 38.86164402643391,
+      "four_image_direct_HST_Gaia_rms_mas": 1.5644254924427028,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 92.64584344091622,
+        "AC": 47.29187574960406,
+        "AD": -34.06138072454928,
+        "BC": -0.3400312108435628,
+        "BD": 1.2237890178193993,
+        "CD": 1.1255007559409478
+      }
+    },
+    {
+      "mass": "mass_off",
+      "centroids": "fixed_B",
+      "omitted": "B",
+      "source_anchors": "ACD",
+      "source_EN_arcsec": [
+        -0.009718698320851843,
+        0.0657911140802824
+      ],
+      "training_HST_fit_rms_mas": 37.33873414846031,
+      "omitted_predicted_minus_HST_mas": 23.641042116604705,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 17.30338408909797,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 1.7207937792426964,
+      "four_image_prediction_Gaia_rms_mas": 26.093371685696358,
+      "four_image_direct_HST_Gaia_rms_mas": 1.5644254924427028,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 44.811302235657195,
+        "AC": 35.31764251675031,
+        "AD": -31.958068522947315,
+        "BC": 5.175536156904855,
+        "BD": 2.266436284680367,
+        "CD": 31.669486982273156
+      }
+    },
+    {
+      "mass": "mass_off",
+      "centroids": "fixed_B",
+      "omitted": "C",
+      "source_anchors": "ABD",
+      "source_EN_arcsec": [
+        -0.007559812046123421,
+        0.07199114463004369
+      ],
+      "training_HST_fit_rms_mas": 32.95074567092111,
+      "omitted_predicted_minus_HST_mas": 53.58294338152759,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 41.358415440622736,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 2.7046436225707113,
+      "four_image_prediction_Gaia_rms_mas": 25.817906591191505,
+      "four_image_direct_HST_Gaia_rms_mas": 1.5644254924427028,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 48.227095381743084,
+        "AC": 27.279647874443526,
+        "AD": -15.802278999412692,
+        "BC": -25.147854282709204,
+        "BD": 1.838175629725356,
+        "CD": 34.93889145662092
+      }
+    },
+    {
+      "mass": "mass_off",
+      "centroids": "fixed_B",
+      "omitted": "D",
+      "source_anchors": "ABC",
+      "source_EN_arcsec": [
+        -0.011695038135449629,
+        0.06534823258880565
+      ],
+      "training_HST_fit_rms_mas": 32.50941255739019,
+      "omitted_predicted_minus_HST_mas": 43.000725905839026,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 25.654442113412287,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 2.256474028106139,
+      "four_image_prediction_Gaia_rms_mas": 25.93113205716163,
+      "four_image_direct_HST_Gaia_rms_mas": 1.5644254924427028,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 35.51863205229506,
+        "AC": 35.201789819466285,
+        "AD": -35.92826027630963,
+        "BC": 14.312601363450312,
+        "BD": 2.3993060834950484,
+        "CD": 35.86248535888558
+      }
+    },
+    {
+      "mass": "mass_off",
+      "centroids": "native_primary",
+      "omitted": "A",
+      "source_anchors": "BCD",
+      "source_EN_arcsec": [
+        -0.002222458247510663,
+        0.05920075894122389
+      ],
+      "training_HST_fit_rms_mas": 14.66141287372228,
+      "omitted_predicted_minus_HST_mas": 80.21568814724719,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 82.26729919079257,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 1.922019707755752,
+      "four_image_prediction_Gaia_rms_mas": 37.51683728955688,
+      "four_image_direct_HST_Gaia_rms_mas": 1.2229621122500474,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 88.66772557617492,
+        "AC": 46.27451769810796,
+        "AD": -33.80572157483789,
+        "BC": -0.18060319439769046,
+        "BD": 1.3445270609722684,
+        "CD": 3.880151957695716
+      }
+    },
+    {
+      "mass": "mass_off",
+      "centroids": "native_primary",
+      "omitted": "B",
+      "source_anchors": "ACD",
+      "source_EN_arcsec": [
+        -0.00969057574328393,
+        0.06633364413701234
+      ],
+      "training_HST_fit_rms_mas": 36.04234094502213,
+      "omitted_predicted_minus_HST_mas": 19.666123911569457,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 16.896165383953335,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 2.051218640894433,
+      "four_image_prediction_Gaia_rms_mas": 25.749853400300246,
+      "four_image_direct_HST_Gaia_rms_mas": 1.2229621122500474,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 44.28109823639693,
+        "AC": 34.58292419074451,
+        "AD": -30.76613330681971,
+        "BC": 3.1977481265871575,
+        "BD": 2.2541910237227967,
+        "CD": 32.326580636014114
+      }
+    },
+    {
+      "mass": "mass_off",
+      "centroids": "native_primary",
+      "omitted": "C",
+      "source_anchors": "ABD",
+      "source_EN_arcsec": [
+        -0.008126440811149657,
+        0.07248226822604308
+      ],
+      "training_HST_fit_rms_mas": 30.627313151608874,
+      "omitted_predicted_minus_HST_mas": 53.74106052360392,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 42.37221499729279,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 1.2362880127938836,
+      "four_image_prediction_Gaia_rms_mas": 25.28930244073451,
+      "four_image_direct_HST_Gaia_rms_mas": 1.2229621122500474,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 44.78804003045957,
+        "AC": 26.329124453866825,
+        "AD": -15.639806644931468,
+        "BC": -24.64177826407081,
+        "BD": 1.9108500124179955,
+        "CD": 36.93787150973162
+      }
+    },
+    {
+      "mass": "mass_off",
+      "centroids": "native_primary",
+      "omitted": "D",
+      "source_anchors": "ABC",
+      "source_EN_arcsec": [
+        -0.012069322357351281,
+        0.06580549373559387
+      ],
+      "training_HST_fit_rms_mas": 30.931345353411096,
+      "omitted_predicted_minus_HST_mas": 41.423562647267296,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 25.7084443386603,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 1.097984694740552,
+      "four_image_prediction_Gaia_rms_mas": 25.569028097054385,
+      "four_image_direct_HST_Gaia_rms_mas": 1.2229621122500474,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 33.0549895368199,
+        "AC": 34.43527803427514,
+        "AD": -35.515589016034255,
+        "BC": 14.211043135002456,
+        "BD": 2.4105370061156464,
+        "CD": 37.361473913456166
+      }
+    },
+    {
+      "mass": "mass_off",
+      "centroids": "drizzle_preflight",
+      "omitted": "A",
+      "source_anchors": "BCD",
+      "source_EN_arcsec": [
+        -0.009113848474850082,
+        0.060668103392648706
+      ],
+      "training_HST_fit_rms_mas": 16.569806656155038,
+      "omitted_predicted_minus_HST_mas": 77.24321768800601,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 62.57039555227183,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 21.368005021949973,
+      "four_image_prediction_Gaia_rms_mas": 30.815894511323823,
+      "four_image_direct_HST_Gaia_rms_mas": 10.881030994132391,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 54.15725108862898,
+        "AC": 42.25986424930625,
+        "AD": -41.97670199693016,
+        "BC": 20.315674301136596,
+        "BD": 2.302066526265662,
+        "CD": 23.34040972366961
+      }
+    },
+    {
+      "mass": "mass_off",
+      "centroids": "drizzle_preflight",
+      "omitted": "B",
+      "source_anchors": "ACD",
+      "source_EN_arcsec": [
+        -0.014273717622075468,
+        0.06869858706640736
+      ],
+      "training_HST_fit_rms_mas": 34.401570346902744,
+      "omitted_predicted_minus_HST_mas": 13.99253039225737,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 6.206147168840043,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 15.004774501027233,
+      "four_image_prediction_Gaia_rms_mas": 24.141862638657248,
+      "four_image_direct_HST_Gaia_rms_mas": 10.881030994132391,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 18.082990226699394,
+        "AC": 29.49931209463921,
+        "AD": -32.591748931774646,
+        "BC": 13.044870745030721,
+        "BD": 2.4433145930688625,
+        "CD": 46.34005995882012
+      }
+    },
+    {
+      "mass": "mass_off",
+      "centroids": "drizzle_preflight",
+      "omitted": "C",
+      "source_anchors": "ABD",
+      "source_EN_arcsec": [
+        -0.014968354114971404,
+        0.07480308769834444
+      ],
+      "training_HST_fit_rms_mas": 22.791155685532107,
+      "omitted_predicted_minus_HST_mas": 61.357387797399156,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 49.77152356312737,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 9.09940298558256,
+      "four_image_prediction_Gaia_rms_mas": 23.396985194946705,
+      "four_image_direct_HST_Gaia_rms_mas": 10.881030994132391,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 6.448406531239016,
+        "AC": 19.97595024987777,
+        "AD": -20.644585827576975,
+        "BC": -5.048417329490121,
+        "BD": 2.44336967354684,
+        "CD": 55.7421636868994
+      }
+    },
+    {
+      "mass": "mass_off",
+      "centroids": "drizzle_preflight",
+      "omitted": "D",
+      "source_anchors": "ABC",
+      "source_EN_arcsec": [
+        -0.01755193968501995,
+        0.06795032032321399
+      ],
+      "training_HST_fit_rms_mas": 30.539702687367708,
+      "omitted_predicted_minus_HST_mas": 34.00627039331958,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 33.40706907735559,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 8.797671355081324,
+      "four_image_prediction_Gaia_rms_mas": 26.930731468791187,
+      "four_image_direct_HST_Gaia_rms_mas": 10.881030994132391,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 2.1603081669770745,
+        "AC": 29.273104580786367,
+        "AD": -38.973706434183214,
+        "BC": 28.470966429124246,
+        "BD": 2.322308268652705,
+        "CD": 53.1105320263116
+      }
+    },
+    {
+      "mass": "mass_free",
+      "centroids": "guarded_A",
+      "omitted": "A",
+      "source_anchors": "BCD",
+      "source_EN_arcsec": [
+        -0.157472467524743,
+        -0.17808542590692006
+      ],
+      "training_HST_fit_rms_mas": 14.227292997874896,
+      "omitted_predicted_minus_HST_mas": 80.90369227697731,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 84.59885194838228,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 2.088361577181564,
+      "four_image_prediction_Gaia_rms_mas": 38.3847597784441,
+      "four_image_direct_HST_Gaia_rms_mas": 1.0461212833128906,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 88.77363670046861,
+        "AC": 53.35994216817426,
+        "AD": -31.78640267841888,
+        "BC": 0.6300015571389395,
+        "BD": 2.5212922336913834,
+        "CD": 14.082182520553488
+      }
+    },
+    {
+      "mass": "mass_free",
+      "centroids": "guarded_A",
+      "omitted": "B",
+      "source_anchors": "ACD",
+      "source_EN_arcsec": [
+        -0.163673291952155,
+        -0.1706080665031103
+      ],
+      "training_HST_fit_rms_mas": 36.034761895594734,
+      "omitted_predicted_minus_HST_mas": 14.384515360078005,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 17.075469733432996,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 1.4922596071031222,
+      "four_image_prediction_Gaia_rms_mas": 28.142094957893352,
+      "four_image_direct_HST_Gaia_rms_mas": 1.0461212833128906,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 48.423078460506076,
+        "AC": 41.570116867658726,
+        "AD": -26.247550101465777,
+        "BC": -0.7033073346383389,
+        "BD": 3.1942991527912454,
+        "CD": 40.66799279571637
+      }
+    },
+    {
+      "mass": "mass_free",
+      "centroids": "guarded_A",
+      "omitted": "C",
+      "source_anchors": "ABD",
+      "source_EN_arcsec": [
+        -0.16339563107392693,
+        -0.16461246416795397
+      ],
+      "training_HST_fit_rms_mas": 27.691043063924372,
+      "omitted_predicted_minus_HST_mas": 57.070980408403365,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 50.36064754655834,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 1.0133257985492314,
+      "four_image_prediction_Gaia_rms_mas": 27.155914453670306,
+      "four_image_direct_HST_Gaia_rms_mas": 1.0461212833128906,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 41.82757253766704,
+        "AC": 33.03353838847215,
+        "AD": -13.517578957297019,
+        "BC": -21.93520785935425,
+        "BD": 2.878924862441181,
+        "CD": 47.96813860470979
+      }
+    },
+    {
+      "mass": "mass_free",
+      "centroids": "guarded_A",
+      "omitted": "D",
+      "source_anchors": "ABC",
+      "source_EN_arcsec": [
+        -0.1669029366582448,
+        -0.1714375934597302
+      ],
+      "training_HST_fit_rms_mas": 31.366843092433726,
+      "omitted_predicted_minus_HST_mas": 38.40906399321666,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 26.939632067422572,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 0.4089777835855674,
+      "four_image_prediction_Gaia_rms_mas": 27.910918436544577,
+      "four_image_direct_HST_Gaia_rms_mas": 1.0461212833128906,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 33.07548576739873,
+        "AC": 41.48049870199202,
+        "AD": -32.93650033755853,
+        "BC": 14.573500144291529,
+        "BD": 3.4906486022719037,
+        "CD": 47.81386023914661
+      }
+    },
+    {
+      "mass": "mass_free",
+      "centroids": "guarded_B",
+      "omitted": "A",
+      "source_anchors": "BCD",
+      "source_EN_arcsec": [
+        -0.15689189696915898,
+        -0.17985409980360864
+      ],
+      "training_HST_fit_rms_mas": 14.445220716267471,
+      "omitted_predicted_minus_HST_mas": 86.65592224663075,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 89.20475564259002,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 2.1841209387296354,
+      "four_image_prediction_Gaia_rms_mas": 40.479301036021226,
+      "four_image_direct_HST_Gaia_rms_mas": 1.9165420692327797,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 93.76608915225052,
+        "AC": 55.623074411810194,
+        "AD": -34.48009575929177,
+        "BC": 4.389193456619296,
+        "BD": 2.50176805150204,
+        "CD": 9.980987901930348
+      }
+    },
+    {
+      "mass": "mass_free",
+      "centroids": "guarded_B",
+      "omitted": "B",
+      "source_anchors": "ACD",
+      "source_EN_arcsec": [
+        -0.16422240071375585,
+        -0.17201218621281855
+      ],
+      "training_HST_fit_rms_mas": 37.98002648403617,
+      "omitted_predicted_minus_HST_mas": 19.934154138289724,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 16.26685463690048,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 2.7744833036043786,
+      "four_image_prediction_Gaia_rms_mas": 28.684143699221725,
+      "four_image_direct_HST_Gaia_rms_mas": 1.9165420692327797,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 47.559224453532124,
+        "AC": 43.286638409742864,
+        "AD": -30.034920331557714,
+        "BC": 6.045136467321527,
+        "BD": 3.3138048435498604,
+        "CD": 40.21346038424417
+      }
+    },
+    {
+      "mass": "mass_free",
+      "centroids": "guarded_B",
+      "omitted": "C",
+      "source_anchors": "ABD",
+      "source_EN_arcsec": [
+        -0.16305902047978124,
+        -0.1658275712074581
+      ],
+      "training_HST_fit_rms_mas": 31.43762976729686,
+      "omitted_predicted_minus_HST_mas": 56.925540333967426,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 48.531598225085745,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 2.821996323865317,
+      "four_image_prediction_Gaia_rms_mas": 27.33501953213293,
+      "four_image_direct_HST_Gaia_rms_mas": 1.9165420692327797,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 45.1765066818823,
+        "AC": 34.9789998553415,
+        "AD": -15.482653214608945,
+        "BC": -19.15395163042399,
+        "BD": 2.887716314318368,
+        "CD": 45.50686503327006
+      }
+    },
+    {
+      "mass": "mass_free",
+      "centroids": "guarded_B",
+      "omitted": "D",
+      "source_anchors": "ABC",
+      "source_EN_arcsec": [
+        -0.16690465434841822,
+        -0.17269350972890435
+      ],
+      "training_HST_fit_rms_mas": 33.43656240667159,
+      "omitted_predicted_minus_HST_mas": 41.22054501012595,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 27.930028337716553,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 2.3850063601342817,
+      "four_image_prediction_Gaia_rms_mas": 28.780011267120113,
+      "four_image_direct_HST_Gaia_rms_mas": 1.9165420692327797,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 34.87424640131985,
+        "AC": 43.20116709837248,
+        "AD": -35.62016291086434,
+        "BC": 18.609011795872902,
+        "BD": 3.527107169338251,
+        "CD": 46.20911132305196
+      }
+    },
+    {
+      "mass": "mass_free",
+      "centroids": "fixed_A",
+      "omitted": "A",
+      "source_anchors": "BCD",
+      "source_EN_arcsec": [
+        -0.1574088461484849,
+        -0.17801399049112454
+      ],
+      "training_HST_fit_rms_mas": 14.150716826989353,
+      "omitted_predicted_minus_HST_mas": 81.57703760352659,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 84.65330759166162,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 2.359815888399271,
+      "four_image_prediction_Gaia_rms_mas": 38.39535924112516,
+      "four_image_direct_HST_Gaia_rms_mas": 1.148326458507072,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 88.9873860426544,
+        "AC": 53.29439845793286,
+        "AD": -31.530595140632613,
+        "BC": 0.15693999768336653,
+        "BD": 2.502348640574837,
+        "CD": 14.01123957344771
+      }
+    },
+    {
+      "mass": "mass_free",
+      "centroids": "fixed_A",
+      "omitted": "B",
+      "source_anchors": "ACD",
+      "source_EN_arcsec": [
+        -0.16375914581045306,
+        -0.1705273660596961
+      ],
+      "training_HST_fit_rms_mas": 36.30798448550082,
+      "omitted_predicted_minus_HST_mas": 14.745015042291994,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 16.752743009728828,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 1.6380906450520487,
+      "four_image_prediction_Gaia_rms_mas": 28.058160395257016,
+      "four_image_direct_HST_Gaia_rms_mas": 1.148326458507072,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 47.87700930798155,
+        "AC": 41.425992414664506,
+        "AD": -26.211712490223135,
+        "BC": -0.6356945966606418,
+        "BD": 3.2010460409833286,
+        "CD": 40.994315833575
+      }
+    },
+    {
+      "mass": "mass_free",
+      "centroids": "fixed_A",
+      "omitted": "C",
+      "source_anchors": "ABD",
+      "source_EN_arcsec": [
+        -0.16335966568612395,
+        -0.16445474808968347
+      ],
+      "training_HST_fit_rms_mas": 28.074068264935153,
+      "omitted_predicted_minus_HST_mas": 57.34953349541585,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 50.55498324516178,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 1.00227406076931,
+      "four_image_prediction_Gaia_rms_mas": 27.203054717166232,
+      "four_image_direct_HST_Gaia_rms_mas": 1.148326458507072,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 41.8072864967246,
+        "AC": 32.81110682777444,
+        "AD": -13.145431379541378,
+        "BC": -22.618526617514135,
+        "BD": 2.865654024417836,
+        "CD": 48.09052679957858
+      }
+    },
+    {
+      "mass": "mass_free",
+      "centroids": "fixed_A",
+      "omitted": "D",
+      "source_anchors": "ABC",
+      "source_EN_arcsec": [
+        -0.16695648793773452,
+        -0.17136995979714612
+      ],
+      "training_HST_fit_rms_mas": 31.61871741657346,
+      "omitted_predicted_minus_HST_mas": 38.80848400065335,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 26.991430119589726,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 0.347084108717182,
+      "four_image_prediction_Gaia_rms_mas": 27.872807202771586,
+      "four_image_direct_HST_Gaia_rms_mas": 1.148326458507072,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 32.702941621578475,
+        "AC": 41.36612187615947,
+        "AD": -32.873851249909876,
+        "BC": 14.564317974567757,
+        "BD": 3.4910382661973927,
+        "CD": 48.03669497035071
+      }
+    },
+    {
+      "mass": "mass_free",
+      "centroids": "fixed_B",
+      "omitted": "A",
+      "source_anchors": "BCD",
+      "source_EN_arcsec": [
+        -0.1565231416971463,
+        -0.17965605059592674
+      ],
+      "training_HST_fit_rms_mas": 14.420832295119315,
+      "omitted_predicted_minus_HST_mas": 86.79368825293398,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 89.8776508260981,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 1.4268927084211118,
+      "four_image_prediction_Gaia_rms_mas": 40.701273498986204,
+      "four_image_direct_HST_Gaia_rms_mas": 1.5644254924427028,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 95.26012512368493,
+        "AC": 55.50538074890028,
+        "AD": -33.434480305330226,
+        "BC": 2.3858916934025274,
+        "BD": 2.402065749411122,
+        "CD": 9.253125869364794
+      }
+    },
+    {
+      "mass": "mass_free",
+      "centroids": "fixed_B",
+      "omitted": "B",
+      "source_anchors": "ACD",
+      "source_EN_arcsec": [
+        -0.16400736773954597,
+        -0.171862468484484
+      ],
+      "training_HST_fit_rms_mas": 38.01108756364279,
+      "omitted_predicted_minus_HST_mas": 20.772303889862183,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 16.766460617041897,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 1.7207937792426964,
+      "four_image_prediction_Gaia_rms_mas": 28.678445777772545,
+      "four_image_direct_HST_Gaia_rms_mas": 1.5644254924427028,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 48.44176296794626,
+        "AC": 43.16355511652955,
+        "AD": -29.386606032663167,
+        "BC": 4.723670158635059,
+        "BD": 3.2852252447864885,
+        "CD": 39.858974378116045
+      }
+    },
+    {
+      "mass": "mass_free",
+      "centroids": "fixed_B",
+      "omitted": "C",
+      "source_anchors": "ABD",
+      "source_EN_arcsec": [
+        -0.1626899293317321,
+        -0.16569132358862723
+      ],
+      "training_HST_fit_rms_mas": 31.825890762956274,
+      "omitted_predicted_minus_HST_mas": 56.44458043328753,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 48.44830908331474,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 2.7046436225707113,
+      "four_image_prediction_Gaia_rms_mas": 27.63197058920458,
+      "four_image_direct_HST_Gaia_rms_mas": 1.5644254924427028,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 46.90633018655603,
+        "AC": 34.92569420045129,
+        "AD": -14.655303753806265,
+        "BC": -21.09721408698715,
+        "BD": 2.8224300050369493,
+        "CD": 44.77266796203503
+      }
+    },
+    {
+      "mass": "mass_free",
+      "centroids": "fixed_B",
+      "omitted": "D",
+      "source_anchors": "ABC",
+      "source_EN_arcsec": [
+        -0.16655961811713768,
+        -0.1725172908487608
+      ],
+      "training_HST_fit_rms_mas": 33.58863677191265,
+      "omitted_predicted_minus_HST_mas": 41.25523071877263,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 27.170197337376624,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 2.256474028106139,
+      "four_image_prediction_Gaia_rms_mas": 28.624897456879406,
+      "four_image_direct_HST_Gaia_rms_mas": 1.5644254924427028,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 36.38403893234249,
+        "AC": 43.09290287697104,
+        "AD": -34.71382745088863,
+        "BC": 16.711749506692286,
+        "BD": 3.5068244492681515,
+        "CD": 45.55140557531172
+      }
+    },
+    {
+      "mass": "mass_free",
+      "centroids": "native_primary",
+      "omitted": "A",
+      "source_anchors": "BCD",
+      "source_EN_arcsec": [
+        -0.15718085130052464,
+        -0.17897119763483818
+      ],
+      "training_HST_fit_rms_mas": 14.173236781426208,
+      "omitted_predicted_minus_HST_mas": 83.78886417678338,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 86.91217830553622,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 1.922019707755752,
+      "four_image_prediction_Gaia_rms_mas": 39.420230416239484,
+      "four_image_direct_HST_Gaia_rms_mas": 1.2229621122500474,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 91.28218062567771,
+        "AC": 54.50304262591817,
+        "AD": -33.133904554168566,
+        "BC": 2.509468475450376,
+        "BD": 2.5114864092429343,
+        "CD": 12.03005884012805
+      }
+    },
+    {
+      "mass": "mass_free",
+      "centroids": "native_primary",
+      "omitted": "B",
+      "source_anchors": "ACD",
+      "source_EN_arcsec": [
+        -0.16394974428250814,
+        -0.17131082721132943
+      ],
+      "training_HST_fit_rms_mas": 36.966612769848645,
+      "omitted_predicted_minus_HST_mas": 17.072151242844235,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 16.53248466335225,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 2.051218640894433,
+      "four_image_prediction_Gaia_rms_mas": 28.379125699885325,
+      "four_image_direct_HST_Gaia_rms_mas": 1.2229621122500474,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 47.977729163243794,
+        "AC": 42.43271186696438,
+        "AD": -28.14141939755723,
+        "BC": 2.688791432934295,
+        "BD": 3.25611724733335,
+        "CD": 40.44188053068456
+      }
+    },
+    {
+      "mass": "mass_free",
+      "centroids": "native_primary",
+      "omitted": "C",
+      "source_anchors": "ABD",
+      "source_EN_arcsec": [
+        -0.16322774236127818,
+        -0.16521936416659042
+      ],
+      "training_HST_fit_rms_mas": 29.537856425921838,
+      "omitted_predicted_minus_HST_mas": 56.96368518873672,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 49.439016029276004,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 1.2362880127938836,
+      "four_image_prediction_Gaia_rms_mas": 27.22567602015214,
+      "four_image_direct_HST_Gaia_rms_mas": 1.2229621122500474,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 43.50061927713796,
+        "AC": 34.009474599831265,
+        "AD": -14.499045052111569,
+        "BC": -20.54472089375963,
+        "BD": 2.8833817286690646,
+        "CD": 46.740891216794125
+      }
+    },
+    {
+      "mass": "mass_free",
+      "centroids": "native_primary",
+      "omitted": "D",
+      "source_anchors": "ABC",
+      "source_EN_arcsec": [
+        -0.16690340030165274,
+        -0.1720654730046596
+      ],
+      "training_HST_fit_rms_mas": 32.34788060206046,
+      "omitted_predicted_minus_HST_mas": 39.76481556324892,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 27.407774868364257,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 1.097984694740552,
+      "four_image_prediction_Gaia_rms_mas": 28.329682759956587,
+      "four_image_direct_HST_Gaia_rms_mas": 1.2229621122500474,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 33.97575863980228,
+        "AC": 42.34484080211996,
+        "AD": -34.27566655423175,
+        "BC": 16.59242183786364,
+        "BD": 3.509003846406813,
+        "CD": 47.010418401988545
+      }
+    },
+    {
+      "mass": "mass_free",
+      "centroids": "drizzle_preflight",
+      "omitted": "A",
+      "source_anchors": "BCD",
+      "source_EN_arcsec": [
+        -0.16388925341866317,
+        -0.17762267663633466
+      ],
+      "training_HST_fit_rms_mas": 19.76262157848635,
+      "omitted_predicted_minus_HST_mas": 80.93963354612269,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 66.69911632090938,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 21.368005021949973,
+      "four_image_prediction_Gaia_rms_mas": 33.441511633434295,
+      "four_image_direct_HST_Gaia_rms_mas": 10.881030994132391,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 57.01692649460779,
+        "AC": 50.69444171742862,
+        "AD": -41.43811489475979,
+        "BC": 22.921165740756578,
+        "BD": 3.4990746635107826,
+        "CD": 31.930685050830107
+      }
+    },
+    {
+      "mass": "mass_free",
+      "centroids": "drizzle_preflight",
+      "omitted": "B",
+      "source_anchors": "ACD",
+      "source_EN_arcsec": [
+        -0.16822178629940931,
+        -0.16897478380123127
+      ],
+      "training_HST_fit_rms_mas": 36.87966976092391,
+      "omitted_predicted_minus_HST_mas": 14.752141675934016,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 3.983256257043699,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 15.004774501027233,
+      "four_image_prediction_Gaia_rms_mas": 26.839584469097023,
+      "four_image_direct_HST_Gaia_rms_mas": 10.881030994132391,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 22.67741246077071,
+        "AC": 37.47948407606236,
+        "AD": -29.679257219438114,
+        "BC": 11.817333819975829,
+        "BD": 3.4689360596030383,
+        "CD": 54.27465986816196
+      }
+    },
+    {
+      "mass": "mass_free",
+      "centroids": "drizzle_preflight",
+      "omitted": "C",
+      "source_anchors": "ABD",
+      "source_EN_arcsec": [
+        -0.16988485438327197,
+        -0.1631180984815945
+      ],
+      "training_HST_fit_rms_mas": 21.732538026748845,
+      "omitted_predicted_minus_HST_mas": 66.47475918835414,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 57.89409472322613,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 9.09940298558256,
+      "four_image_prediction_Gaia_rms_mas": 26.684772786440828,
+      "four_image_direct_HST_Gaia_rms_mas": 10.881030994132391,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 5.288004005642506,
+        "AC": 27.959382206192004,
+        "AD": -19.749250368892717,
+        "BC": -0.496373463577811,
+        "BD": 3.3565133486690684,
+        "CD": 65.7032263862402
+      }
+    },
+    {
+      "mass": "mass_free",
+      "centroids": "drizzle_preflight",
+      "omitted": "D",
+      "source_anchors": "ABC",
+      "source_EN_arcsec": [
+        -0.17218156430788176,
+        -0.1700137982247311
+      ],
+      "training_HST_fit_rms_mas": 33.770314719018664,
+      "omitted_predicted_minus_HST_mas": 32.36871606841723,
+      "omitted_predicted_minus_Gaia_anchor_registered_mas": 36.39625231036127,
+      "omitted_direct_HST_minus_Gaia_anchor_registered_mas": 8.797671355081324,
+      "four_image_prediction_Gaia_rms_mas": 30.035645649952794,
+      "four_image_direct_HST_Gaia_rms_mas": 10.881030994132391,
+      "pair_prediction_minus_Gaia_mas": {
+        "AB": 3.3682928320361043,
+        "AC": 37.33839896367954,
+        "AD": -37.70471128034342,
+        "BC": 30.76745442151241,
+        "BD": 3.4039065684096386,
+        "CD": 62.868198421335364
+      }
+    }
+  ]
+}

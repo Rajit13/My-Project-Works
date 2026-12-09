@@ -1,0 +1,62 @@
+HE 0435-1223 | HST and Gaia DR4 astrometry | arXiv v1
+
+Versioned public project snapshot:
+https://github.com/Rajit13/My-Project-Works/tree/caf719b950d9c652a00889c82c7628ba2371952e/GAIA4%20Lens
+
+1. Obtain the linked snapshot and work in its "GAIA4 Lens" directory.
+   Keep the existing relative data/, figures/, and paper/ paths.
+   The original scoring rule and HST predictions were archived before
+   scoring the Gaia positions:
+   https://github.com/Rajit13/My-Project-Works/commit/5832cdccf5ff2a6cb3878dacedde3d708e6ab5c6
+
+2. Reproduce the main static and initial epoch analyses from that directory.
+   Use Python with NumPy, SciPy, Matplotlib, Astropy, and Pillow. The fixed
+   lens-model/source-anchor checks use lenstronomy 1.14.3, Astropy 8.0.3,
+   and threadpoolctl. Set OPENBLAS_NUM_THREADS=1. Use a fresh output directory:
+       mkdir -p replay
+       python compare_gaia_static.py --out replay/gaia_static_vs_hst.json
+       python gaia_bc_injection.py --out replay/gaia_bc_injection.json
+       python gaia_bc_period_robustness.py --out replay/gaia_bc_period_robustness.json
+   The epoch inputs were downloaded via ESA Gaia Archive DataLink: choose
+   epoch astrometry in CSV for the four Gaia DR4 source IDs cited in Table 1.
+   The snapshot preserves the input exports; the hashes are listed here in
+   input_sha256.txt. Credit: ESA, Gaia DPAC. Gaia archive data retain their
+   original terms; the arXiv manuscript licence does not relicense those data.
+   https://gea.esac.esa.int/archive/
+   https://www.cosmos.esa.int/web/gaia-users/license
+
+3. Reproduce the enriched third/fifth-harmonic run. The frozen reference
+   output figures/gaia_k35_crosscheck.json is in the public snapshot.
+   Run gaia_dr4_k35_query.adql in both ESA and Heidelberg ARI TAP,
+   save the CSVs as data/gaia_dr4_k35_esa.csv and
+   data/gaia_dr4_k35_ari.csv. Run gaia_dr4_k35_snr_query.adql in ESA TAP
+   and save as data/gaia_dr4_k35_snr.csv. TAP serialization and row order
+   can differ and change the file hashes without changing the numeric rows.
+   ESA: https://gea.esac.esa.int/archive/
+   ARI: https://gaia.ari.uni-heidelberg.de/
+   Copy gaia_k35_crosscheck.py into the project root alongside
+   gaia_bc_injection.py, then run:
+       python gaia_k35_crosscheck.py --out replay/gaia_k35_crosscheck.json
+
+4. For the post-hoc source-anchor sensitivity, put hek_source_anchor_test.py
+   in the project root (or set PYTHONPATH to that root) and run:
+       python hek_source_anchor_test.py --out replay/source_anchor_results.json
+   source_anchor_results.csv and .json are the archived diagnostics. The
+   check changes only the three HST centroids used to infer the 2D source
+   position; the mass parameters never change. It is not an independent
+   fit of the mass distribution or an independent external model.
+
+5. HST program 12889: hst_exposures.tsv gives the MAST retrieval URLs and
+   SHA-256 hash for each calibrated FLT. The drizzled F160W mosaic
+   hst_12889_01_wfc3_ir_f160w_ibyg01_drz.fits (archived compressed as .gz
+   in the snapshot) is a separate HST input from the same program.
+   The detector PSF is PSFSTD_WFC3IR_F160W.fits from the STScI WFC3 library;
+   match the checksum in hst_psf_sha256.txt if reproducing the native fits.
+   These detector inputs are not needed for the four quick replays above.
+   https://mast.stsci.edu/
+   https://www.stsci.edu/hst/instrumentation/wfc3/data-analysis/psf
+
+6. The final figure and evidence scripts accompany this article. Place
+   them in paper/ under the snapshot, keep the final article source
+   separately, and read their input paths before running. The plotting
+   driver uses frozen fit results rather than rerunning PSO/MCMC.

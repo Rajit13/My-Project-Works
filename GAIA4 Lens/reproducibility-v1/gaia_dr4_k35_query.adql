@@ -1,0 +1,1 @@
+SELECT source_id, astro_n_obs, astro_scanangle_ampl3, astro_scanangle_ampl5, astro_scanangle_ampl35, astro_scanangle_sig3, astro_scanangle_sig5, astro_scanangle_sig35, astro_scanangle_red_chi2 FROM gaiadr4.spurious_signal WHERE source_id IN (3178020716638059264,3178020716640423680,3178020716638059136,3178020716638059392)

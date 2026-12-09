@@ -1,0 +1,11 @@
+# Python 3.12 (tested with 3.12.16)
+astropy==8.0.3
+numpy==2.3.5
+scipy==1.17.0
+matplotlib==3.10.8
+Pillow==13.0.0
+threadpoolctl==3.6.0
+lenstronomy==1.14.3
+numba==0.68.1
+llvmlite==0.50.0
+drizzle==3.1.0

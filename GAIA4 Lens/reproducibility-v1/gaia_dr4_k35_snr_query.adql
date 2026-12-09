@@ -1,0 +1,1 @@
+SELECT source_id, astro_scanangle_ampl3_over_error, astro_scanangle_ampl5_over_error, astro_scanangle_ampl35_over_error FROM gaiadr4.spurious_signal WHERE source_id IN (3178020716638059264,3178020716640423680,3178020716638059136,3178020716638059392)
