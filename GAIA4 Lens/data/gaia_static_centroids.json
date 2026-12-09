@@ -1,0 +1,36 @@
+{
+  "release": "Gaia DR4 main catalogue, ESA TAP",
+  "source_table": "gaiadr4.gaia_source",
+  "position_provenance": "Catalogue ra/dec; independently cross-checked against the identical ra0/dec0 references in the project DataLink files.",
+  "adql": "SELECT source_id, ra, dec, phot_g_mean_mag FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec), CIRCLE('ICRS',69.5619,-12.28745,0.001388888889))",
+  "label_provenance": "Existing notebook A-D CASTLES match, unchanged before prediction scoring.",
+  "catalogue_rows_sha256": "1b473083e00dd641b0ad9674037d805c5ba3947b89c7557093957ae20cb966a2",
+  "images": {
+    "A": {
+      "source_id": "3178020716638059264",
+      "ra_deg": 69.56230463163874,
+      "dec_deg": -12.287314114009263,
+      "phot_g_mean_mag": 18.508379
+    },
+    "B": {
+      "source_id": "3178020716640423680",
+      "ra_deg": 69.56188488820318,
+      "dec_deg": -12.287160555691761,
+      "phot_g_mean_mag": 18.4388
+    },
+    "C": {
+      "source_id": "3178020716638059136",
+      "ra_deg": 69.56160342059759,
+      "dec_deg": -12.28748166813024,
+      "phot_g_mean_mag": 18.77963
+    },
+    "D": {
+      "source_id": "3178020716638059392",
+      "ra_deg": 69.56203804882858,
+      "dec_deg": -12.28776249885804,
+      "phot_g_mean_mag": 19.183908
+    }
+  },
+  "catalogue_reference_epoch": "J2017.5 (TCB)",
+  "errors": "Formal uncertainties not available in the returned position query; not inferred from per-CCD errors."
+}
