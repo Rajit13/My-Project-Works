@@ -1,0 +1,124 @@
+{
+  "gaia_used": false,
+  "wing_pixels": 25,
+  "drizzle_core_pixels": 9,
+  "smaller_core_pixels": 9,
+  "native_files": [
+    "ibyg01k7q",
+    "ibyg01kcq",
+    "ibyg01khq",
+    "ibyg01kmq",
+    "ibyg01kuq",
+    "ibyg01kzq",
+    "ibyg01l5q",
+    "ibyg01laq"
+  ],
+  "native_core_pixels": [
+    10,
+    8,
+    10,
+    9,
+    10,
+    9,
+    8,
+    9
+  ],
+  "results": [
+    {
+      "name": "Initial center",
+      "shift_pix": [
+        0.0,
+        0.0
+      ],
+      "east_north_mas": [
+        0.0,
+        0.0
+      ],
+      "flux": 285.35649753458415,
+      "core_rms": 35.2198192229118,
+      "wing_rms": 13.269881744148222,
+      "wing_raw_rms_e_per_s": 0.2809284115443257,
+      "original_peak_e_per_s": 0.12850832039920634
+    },
+    {
+      "name": "Drizzled core",
+      "shift_pix": [
+        0.022310187241321833,
+        -0.050814392827551944
+      ],
+      "east_north_mas": [
+        -2.8612714646000037,
+        -6.5169504531197715
+      ],
+      "flux": 286.26915117174934,
+      "core_rms": 29.25568129045848,
+      "wing_rms": 11.75983137240617,
+      "wing_raw_rms_e_per_s": 0.24270569657809912,
+      "original_peak_e_per_s": -0.09135428632852083
+    },
+    {
+      "name": "Drizzled smaller core",
+      "shift_pix": [
+        0.022310187241321833,
+        -0.050814392827551944
+      ],
+      "east_north_mas": [
+        -2.8612714646000037,
+        -6.5169504531197715
+      ],
+      "flux": 286.26915117174934,
+      "core_rms": 29.25568129045848,
+      "wing_rms": 11.75983137240617,
+      "wing_raw_rms_e_per_s": 0.24270569657809912,
+      "original_peak_e_per_s": -0.09135428632852083
+    },
+    {
+      "name": "Native short exposures",
+      "shift_pix": [
+        0.11060903567746892,
+        -0.10699635055211877
+      ],
+      "east_north_mas": [
+        -14.185587833648942,
+        -13.722304255626142
+      ],
+      "flux": 283.3807050760256,
+      "core_rms": 46.69325356694937,
+      "wing_rms": 12.061264507432204,
+      "wing_raw_rms_e_per_s": 0.23748078328895117,
+      "original_peak_e_per_s": -0.5683485427404209
+    },
+    {
+      "name": "Native short A",
+      "shift_pix": [
+        0.10000451063823138,
+        -0.08676334224490313
+      ],
+      "east_north_mas": [
+        -12.825561494128166,
+        -11.127418776715462
+      ],
+      "flux": 284.3568877140826,
+      "core_rms": 41.64661468809411,
+      "wing_rms": 11.942431762968054,
+      "wing_raw_rms_e_per_s": 0.2371007041266011,
+      "original_peak_e_per_s": -0.47509124277148507
+    },
+    {
+      "name": "Native short B",
+      "shift_pix": [
+        0.12697359157873397,
+        -0.13186617442010343
+      ],
+      "east_north_mas": [
+        -16.284337224059453,
+        -16.911862488934823
+      ],
+      "flux": 281.5910539962436,
+      "core_rms": 54.67499986905743,
+      "wing_rms": 12.486887835525366,
+      "wing_raw_rms_e_per_s": 0.2443482880231949,
+      "original_peak_e_per_s": -0.6922641703950281
+    }
+  ]
+}
